@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-04-15",
+  "required_fields": {
+    "memory_record": [
+      "id",
+      "content",
+      "source",
+      "source_type",
+      "confidence",
+      "verification_status",
+      "created_at",
+      "updated_at"
+    ]
+  },
+  "field_definitions": {
+    "id": {
+      "type": "string",
+      "description": "唯一識別碼",
+      "example": "mem_20260415_001"
+    },
+    "content": {
+      "type": "string",
+      "description": "記憶的主要內容"
+    },
+    "source": {
+      "type": "string",
+      "description": "記憶來源 URL 或識別",
+      "required": true,
+      "example": "https://telegram.com/message/123"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": ["url", "chat", "manual", "api", "file"],
+      "description": "來源類型",
+      "required": true
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "low", "unverified"],
+      "description": "資訊可信度",
+      "required": true
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": ["verified", "pending", "disputed"],
+      "description": "驗證狀態",
+      "required": true
+    },
+    "entity_ref": {
+      "type": "string",
+      "description": "關聯的實體名稱（可選）"
+    },
+    "tags": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "標籤列表"
+    },
+    "embedding": {
+      "type": "array",
+      "items": {"type": "number"},
+      "description": "向量嵌入（可選，用於語意搜尋）"
+    }
+  },
+  "confidence_rules": {
+    "high": "來源可靠、多重驗證、無矛盾",
+    "medium": "來源基本可靠、單一來源",
+    "low": "來源存疑或未驗證",
+    "unverified": "待驗證的新資訊"
+  },
+  "verification_rules": {
+    "verified": "已通過矛盾偵測或手動確認",
+    "pending": "等待驗證",
+    "disputed": "與現有記憶矛盾"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "老爺": {
+    "name": "老爺",
+    "compiled_truth": "老爺是張家的家主，主要使用 Telegram 與蘇茉溝通",
+    "timeline": [
+      "2026-04-13: 討論 SumoMemory 改善方向",
+      "2026-04-13: 確認 GitHub 上傳 SOP（含律師檢查）"
+    ],
+    "last_updated": "2026-04-13",
+    "update_count": 2,
+    "metadata": {},
+    "layer": "agent"
+  },
+  "測試記憶": {
+    "name": "測試記憶",
+    "compiled_truth": "",
+    "timeline": [],
+    "last_updated": "2026-04-13",
+    "update_count": 0,
+    "metadata": {},
+    "layer": "agent"
+  },
+  "user:老爺": {
+    "name": "user:老爺",
+    "compiled_truth": "根據 2026-04-14: 喜歡簡潔的回覆 的記錄，這是一個重要的发展。",
+    "timeline": [
+      "2026-04-14: 喜歡簡潔的回覆"
+    ],
+    "last_updated": "2026-04-27",
+    "update_count": 2,
+    "metadata": {},
+    "layer": "user"
+  },
+  "session:討論主題": {
+    "name": "session:討論主題",
+    "compiled_truth": "根據 2026-04-14: SumoMemory 改善 的記錄，這是一個重要的发展。",
+    "timeline": [
+      "2026-04-14: SumoMemory 改善"
+    ],
+    "last_updated": "2026-04-27",
+    "update_count": 2,
+    "metadata": {},
+    "layer": "session"
+  },
+  "session:對話上下文": {
+    "name": "session:對話上下文",
+    "compiled_truth": "根據 2026-04-14: 討論 SumoMemory 驗收 的記錄，這是一個重要的发展。",
+    "timeline": [
+      "2026-04-14: 討論 SumoMemory 驗收"
+    ],
+    "last_updated": "2026-04-27",
+    "update_count": 2,
+    "metadata": {},
+    "layer": "session"
+  },
+  "agent:測試": {
+    "name": "agent:測試",
+    "compiled_truth": "根據 2026-04-14: 驗收測試 的記錄，這是一個重要的发展。",
+    "timeline": [
+      "2026-04-14: 驗收測試"
+    ],
+    "last_updated": "2026-04-27",
+    "update_count": 2,
+    "metadata": {},
+    "layer": "agent"
+  },
+  "TestAPI": {
+    "name": "TestAPI",
+    "compiled_truth": "API_Test",
+    "timeline": [],
+    "last_updated": "2026-04-14",
+    "update_count": 1,
+    "metadata": {},
+    "layer": "agent"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "mem_20260415_f33135": {
+    "id": "mem_20260415_f33135",
+    "content": "老爺討論 SumoMemory 改善方向",
+    "source": "https://telegram.me/message/12345",
+    "source_type": "chat",
+    "confidence": "high",
+    "verification_status": "verified",
+    "created_at": "2026-04-15T23:52:40.758717",
+    "updated_at": "2026-04-15T23:52:40.758720",
+    "entity_ref": "老爺",
+    "tags": [
+      "sumo-memory",
+      "討論"
+    ],
+    "embedding": null,
+    "metadata": {}
+  },
+  "mem_20260415_9ad3cd": {
+    "id": "mem_20260415_9ad3cd",
+    "content": "老爺討論 SumoMemory 改善方向",
+    "source": "https://telegram.me/message/12345",
+    "source_type": "chat",
+    "confidence": "high",
+    "verification_status": "verified",
+    "created_at": "2026-04-15T23:52:46.458011",
+    "updated_at": "2026-04-15T23:52:46.458014",
+    "entity_ref": "老爺",
+    "tags": [
+      "sumo-memory",
+      "討論"
+    ],
+    "embedding": null,
+    "metadata": {}
+  }
+}

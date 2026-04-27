@@ -1,0 +1,32 @@
+{
+  "mem_b503576b": {
+    "id": "mem_b503576b",
+    "content": "這是測試記憶：老爺 Francis 喜歡簡潔回覆",
+    "atoms": [],
+    "entities": [],
+    "keywords": [],
+    "unknown_gaps": [
+      "缺乏足夠的來源資訊"
+    ],
+    "confidence": 0.85,
+    "source": "手動測試",
+    "timestamp": "2026-04-16",
+    "last_verified": "2026-04-16",
+    "privacy": "🔓public"
+  },
+  "mem_5efa311e": {
+    "id": "mem_5efa311e",
+    "content": "老爺 Francis 喜歡簡潔回覆",
+    "atoms": [],
+    "entities": [],
+    "keywords": [],
+    "unknown_gaps": [
+      "缺乏足夠的來源資訊"
+    ],
+    "confidence": 0.85,
+    "source": "手動測試",
+    "timestamp": "2026-04-16",
+    "last_verified": "2026-04-16",
+    "privacy": "🔓public"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "老爺": {
+    "name": "老爺",
+    "compiled_truth": "老爺是張家的家主\n主要使用 Telegram 與蘇茉溝通",
+    "timeline": [
+      "2026-04-15: 討論 SumoMemory 改善方向",
+      "2026-04-15: 確認 GitHub 上傳 SOP"
+    ],
+    "last_updated": "2026-04-15",
+    "update_count": 4,
+    "metadata": {},
+    "sources": [
+      "https://telegram.me/message/12345",
+      "https://telegram.me/message/12346"
+    ],
+    "confidence": "high",
+    "verification_status": "pending"
+  }
+}
